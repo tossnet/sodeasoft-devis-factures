@@ -39,7 +39,7 @@ Le logiciel trouve son origine dans **Etudes**, premier programme développé en
 
 ## Configuration requise
 
-Windows 7/8/8.1 Pro/10 64 bits, 8 Go RAM, .NET Framework 4.8, résolution > 1280x1024. Office 32 bits (2003-2016) optionnel pour les modèles d'impression.
+Windows 7/8/8.1 Pro/10 64 bits, 8 Go RAM, .NET Framework 4.8, résolution > 1280x1024. Office 32 bits (2003-2016) optionnel pour les modèles d'export.
 
 ## Installation
 
