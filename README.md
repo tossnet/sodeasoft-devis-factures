@@ -40,3 +40,6 @@ Logiciel propriétaire, code source non fourni. Usage libre et gratuit, sans gar
 ## vidéo :
 [![Créer un poste dans un devis](https://img.youtube.com/vi/L7gLTRzy0f4/mqdefault.jpg)](https://www.youtube.com/watch?v=L7gLTRzy0f4)
 
+## Captures écrans
+
+![Interface du devis](screenshots/devis-simple.png)
