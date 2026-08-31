@@ -14,7 +14,7 @@ Le logiciel trouve son origine dans **Etudes**, premier programme développé en
 
 ![Interface du devis](screenshots/devis-simple.png)
 
-![ecran-logiciel-devis-facture](screenshots/ecran-logiciel-devis-facture.png)
+<img width="782" height="642" alt="liste-factures" src="https://github.com/user-attachments/assets/15c8c51f-2064-47b4-b030-949ae4d3fd53" />
 
 ![question-fiche-de-calcul-devis](screenshots/question-fiche-de-calcul-devis.jpg)
 
