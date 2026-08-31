@@ -50,4 +50,6 @@ Logiciel propriétaire, code source non fourni. Usage libre et gratuit, sans gar
 
 ![imprimer-devis-facture](screenshots/imprimer-devis-facture.png)
 
+![creation-facture-situation](screenshots/creation-facture-situation.png)
+
 ![creation-ouvrage-dynamique](screenshots/creation-ouvrage-dynamique.png)
