@@ -43,3 +43,11 @@ Logiciel propriétaire, code source non fourni. Usage libre et gratuit, sans gar
 ## Captures écrans
 
 ![Interface du devis](screenshots/devis-simple.png)
+
+![ecran-logiciel-devis-facture](screenshots/ecran-logiciel-devis-facture.png.png)
+
+![question-fiche-de-calcul-devis](screenshots/question-fiche-de-calcul-devis.jpg)
+
+![imprimer-devis-facture](screenshots/imprimer-devis-facture.png)
+
+![creation-ouvrage-dynamique](screenshots/creation-ouvrage-dynamique.png)
