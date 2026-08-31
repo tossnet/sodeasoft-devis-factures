@@ -8,7 +8,7 @@ Contrôle de licence retiré. Fourni tel quel, gratuitement.
 
 ## Historique
 
-Le logiciel trouve son origine dans **Etudes**, premier programme développé en Visual Basic sous Windows (1996-1998), diffusé en shareware dès 1999. En 2002, à la création de la marque SodeaSoft, Etudes est scindé en deux versions : une version majeure **Business** et une version allégée qui garde le nom **Etudes**. Les deux évoluent en parallèle pendant plus de dix ans (jusqu'à la version 5.x), migrant du VB vers le C# à partir de 2008. En 2016, pour les 20 ans de la gamme, Etudes et Business fusionnent pour devenir **SodeaSoft Devis Factures**, avec une interface repensée et un nouveau moteur de base de données. La version 8 sort en 2019 ; le logiciel est retiré de la vente en 2020, SodeaSoft se recentrant sur ses solutions de planning en ligne (Planning Web, GNT Planning).
+Le logiciel trouve son origine dans **Etudes**, premier programme développé en Visual Basic sous Windows (1996-1998), diffusé en shareware dès 1999. En 2002, à la création de la marque SodeaSoft, Etudes est scindé en deux versions : une version majeure **Business** et une version allégée qui garde le nom **Etudes**. Les deux évoluent en parallèle pendant plus de dix ans (jusqu'à la version 5.x), migrant du VB vers le C# à partir de 2008. En 2016, pour les 20 ans de la gamme, Etudes et Business fusionnent pour devenir **SodeaSoft Devis Factures**, avec une interface repensée et un nouveau moteur de base de données. La version 8 sort en 2019 ; le logiciel est retiré de la vente en 2020, SodeaSoft se recentrant sur ses solutions de planning en ligne ([Planning Web](https://www.sodeasoft.com/planning-web/), [GNT Planning](https://agreeable-ground-07276ee03.1.azurestaticapps.net/)).
 
 ## Captures écrans
 
