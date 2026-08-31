@@ -19,7 +19,7 @@ Le logiciel trouve son origine dans **Etudes**, premier programme développé en
 - **Fournitures** : bibliothèque de produits par marque/catégorie, tarifs multi-fournisseurs, tableaux abaques de prix
 - **Adresses** : gestion clients/fournisseurs, codes postaux automatiques, étiquettes de publipostage
 - **Options BTP** (module complémentaire) : révisions et actualisations de marché, DGD, cautions bancaires, retenues de garantie, avances de démarrage
-- **Autres** : gestion des affaires (dossiers), gestion des droits utilisateurs, effets de commerce (lettres de change, billets à ordre), exports comptables (CIEL, SAGE, EBP, QuadraCompta, CCMX Winner)
+- **Autres** : gestion des affaires (dossiers), gestion des droits utilisateurs, effets de commerce (lettres de change, billets à ordre)
 
 ## Configuration requise
 
@@ -36,3 +36,7 @@ Manuel d'utilisation complet joint en asset de la release.
 ## Licence
 
 Logiciel propriétaire, code source non fourni. Usage libre et gratuit, sans garantie.
+
+## vidéo :
+[![Créer un poste dans un devis](https://img.youtube.com/vi/L7gLTRzy0f4/maxresdefault.jpg)](https://www.youtube.com/watch?v=L7gLTRzy0f4)
+
