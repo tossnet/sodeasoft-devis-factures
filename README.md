@@ -10,6 +10,22 @@ Contrôle de licence retiré. Fourni tel quel, gratuitement.
 
 Le logiciel trouve son origine dans **Etudes**, premier programme développé en Visual Basic sous Windows par Christophe Peugnet (1996-1998), diffusé en shareware dès 1999. En 2002, à la création de la marque SodeaSoft, Etudes est scindé en deux versions : une version majeure **Business** et une version allégée qui garde le nom **Etudes**. Les deux évoluent en parallèle pendant plus de dix ans (jusqu'à la version 5.x), migrant du VB vers le C# à partir de 2008. En 2016, pour les 20 ans de la gamme, Etudes et Business fusionnent pour devenir **SodeaSoft Devis Factures**, avec une interface repensée et un nouveau moteur de base de données. La version 8 sort en 2019 ; le logiciel est retiré de la vente en 2020, SodeaSoft se recentrant sur ses solutions de planning en ligne (Planning Web, GNT Planning).
 
+## Captures écrans
+
+![Interface du devis](screenshots/devis-simple.png)
+
+![ecran-logiciel-devis-facture](screenshots/ecran-logiciel-devis-facture.png.png)
+
+![question-fiche-de-calcul-devis](screenshots/question-fiche-de-calcul-devis.jpg)
+
+![imprimer-devis-facture](screenshots/imprimer-devis-facture.png)
+
+![ecran-logiciel-devis-facture](screenshots/ecran-logiciel-devis-facture.png)
+
+![creation-facture-situation](screenshots/creation-facture-situation.png)
+
+![creation-ouvrage-dynamique](screenshots/creation-ouvrage-dynamique.png)
+
 ## Fonctionnalités
 
 - **Devis** : sous-détail par article avec coefficients (matière, main d'œuvre), métré géométrique intégré (calcul de surfaces/volumes par formes géométriques), variantes et options de chiffrage, insertion de titres/sous-totaux/notes, TVA différente par poste
@@ -40,16 +56,3 @@ Logiciel propriétaire, code source non fourni. Usage libre et gratuit, sans gar
 ## vidéo :
 [![Créer un poste dans un devis](https://img.youtube.com/vi/L7gLTRzy0f4/mqdefault.jpg)](https://www.youtube.com/watch?v=L7gLTRzy0f4)
 
-## Captures écrans
-
-![Interface du devis](screenshots/devis-simple.png)
-
-![ecran-logiciel-devis-facture](screenshots/ecran-logiciel-devis-facture.png.png)
-
-![question-fiche-de-calcul-devis](screenshots/question-fiche-de-calcul-devis.jpg)
-
-![imprimer-devis-facture](screenshots/imprimer-devis-facture.png)
-
-![creation-facture-situation](screenshots/creation-facture-situation.png)
-
-![creation-ouvrage-dynamique](screenshots/creation-ouvrage-dynamique.png)
