@@ -31,7 +31,7 @@ Téléchargez `devis_factures.exe` dans les [Releases](../../releases) et exécu
 
 ## Documentation
 
-Manuel d'utilisation complet joint en asset de la release.
+Manuel d'utilisation complet joint en asset de la [Releases](../../releases).
 
 ## Licence
 
