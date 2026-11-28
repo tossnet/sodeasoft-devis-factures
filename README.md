@@ -43,7 +43,7 @@ Windows 7/8/8.1 Pro/10 64 bits, 8 Go RAM, .NET Framework 4.8, résolution > 1280
 
 ## Installation
 
-Téléchargez `devis_factures.exe` dans les [Releases](../../releases) et exécutez-le en Administrateur.
+Téléchargez `sodeasoft-devis-factures_setup.exe` dans les [Releases](../../releases) et exécutez-le en Administrateur.
 
 ## Documentation
 
